@@ -16,7 +16,10 @@ For example if we wanted to filter by a certain brand we click on "Filtros de te
 
 <img width="393" height="373" alt="image" src="https://github.com/user-attachments/assets/a621aa3a-2e48-4a13-9159-c78583683741" />
 
-After that it pop ups the filter screen:
+We can filter by "dax" brand for example and we would see the following:
 
-<img width="393" height="373" alt="image" src="https://github.com/user-attachments/assets/aa6d856a-d353-4f64-a863-d7b5df7c953a" />
+<img width="684" height="414" alt="image" src="https://github.com/user-attachments/assets/36610123-dc05-4621-ad1b-8996c5850bbe" />
 
+Here is the testing url web app so you can check it by yourself:
+
+https://trucks-app-1.onrender.com/
