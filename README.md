@@ -23,3 +23,8 @@ We can filter by "dax" brand for example and we would see the following:
 Here is the testing url web app so you can check it by yourself:
 
 https://trucks-app-1.onrender.com/
+
+Credentials:
+
+User: admin
+Password: comida
